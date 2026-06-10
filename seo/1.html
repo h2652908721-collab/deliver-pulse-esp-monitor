@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Detect ESP deliverability problems before impact — DeliverPulse</title>
+<meta name="description" content="By the time your open rates tank or a client texts you asking why their confirmation email went to spam, the damage is already done. Deliver">
+<meta property="og:type" content="article"><meta property="og:title" content="Detect ESP deliverability problems before impact — DeliverPulse">
+<style>
+:root{--ink:#0d1b2a;--bg:#f5f8fb;--card:#fff;--teal:#0b7d73;--muted:#5a6b7b;--line:#e3eaf1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;color:var(--ink);
+background:var(--bg);line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:24px 20px 60px}
+.back{display:inline-block;color:var(--teal);text-decoration:none;font-size:.9rem;margin-bottom:20px}
+h1{font-size:clamp(1.5rem,1.2rem+2vw,2rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.intro{font-size:1.08rem;color:#26323f;margin-bottom:8px}
+h2{font-size:1.15rem;margin:26px 0 6px;letter-spacing:-.01em}
+p{margin-bottom:6px;color:#2c3a47}
+.takeaway{background:#e3f4f1;border-left:3px solid var(--teal);border-radius:10px;
+padding:16px 18px;margin:28px 0;font-weight:600}
+.cta{display:block;text-align:center;background:linear-gradient(135deg,#0e9488,#0b7d73);
+color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:12px;margin:24px 0}
+.disc{background:#fff8ec;border:1px solid #f4e3c1;color:#7a5c1e;border-radius:10px;
+padding:12px 14px;font-size:.82rem;line-height:1.6;margin-top:24px}
+footer{color:#8a98a6;font-size:.78rem;margin-top:20px;text-align:center}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← Back to DeliverPulse</a>
+<h1>Detect ESP deliverability problems before impact</h1>
+<p class="intro">By the time your open rates tank or a client texts you asking why their confirmation email went to spam, the damage is already done. Deliverability problems rarely announce themselves — they bleed out quietly over days or weeks before anyone notices. If you're sending through an ESP like Mailchimp, Klaviyo, SendGrid, Postmark, or similar, here's how to catch the warning signs early, before they turn into a reputation crater you have to dig out of.</p>
+<h2>Set up Google Postmaster Tools on day one</h2><p>Google gives you a free dashboard showing how Gmail sees your sending domain and IP — reputation rating, spam rate, delivery errors, the lot. Most senders never set it up until something breaks. Do it before your first campaign goes out. A steady yellow or red domain reputation is your earliest smoke alarm, and it costs you nothing to watch.</p><h2>Register for ISP feedback loops</h2><p>Major mailbox providers let senders register to receive complaint notifications directly, so you hear about spam reports in near-real-time instead of discovering them weeks later in a bounce report. Your ESP may handle this automatically on shared IPs — check their documentation or ask their support team. On dedicated IPs, registration is your own responsibility, so confirm what's covered and what isn't.</p><h2>Read your bounce codes, not just the numbers</h2><p>A spike in soft bounces from a single provider like Gmail or Outlook often means your IP or domain has been rate-limited or quietly blocklisted — it's not just a list hygiene issue. The SMTP error codes buried in your bounce logs tell the real story. Codes in the 421 and 550 range are worth looking up or escalating to your ESP's deliverability team before your next send.</p><h2>Run inbox placement tests before big sends</h2><p>Tools like GlockApps, Mail Tester, and similar services let you send a test message to a spread of real mailboxes and see exactly where it lands — inbox, promotions tab, spam, or silently dropped. Even a basic free-tier test once a week catches drift before it becomes a crisis. Think of it like a smoke alarm check: boring until the day it saves you.</p><h2>Audit your SPF, DKIM, and DMARC records regularly</h2><p>Authentication misconfigurations are silent killers. Your emails look fine on your end, but mailbox providers quietly discard or quarantine them on the other side. Use a free tool like MXToolbox to verify these records any time you change hosting, add a sending domain, or onboard a new ESP. If anything looks off, fix it before your next campaign or get a specialist to check — do not guess on this one.</p>
+<div class="takeaway">👉 Pick one thing from this list you haven't set up yet — Google Postmaster Tools, an inbox placement test, or a DMARC record check — and do it before your next send goes out.</div>
+<a class="cta" href="../index.html#join">Get the full checklist + early access →</a>
+<div class="disc">⚠️ General reference based on public information — not professional advice. Always verify specifics with official sources or a qualified professional.</div>
+<footer>© DeliverPulse</footer>
+</div></body></html>

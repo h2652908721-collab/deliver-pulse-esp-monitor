@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beehiiv Mailchimp email delivery monitoring — DeliverPulse</title>
+<meta name="description" content="You hit send, watch the open rate tick up, and then quietly wonder: are these emails actually landing in inboxes, or disappearing into spam ">
+<meta property="og:type" content="article"><meta property="og:title" content="Beehiiv Mailchimp email delivery monitoring — DeliverPulse">
+<style>
+:root{--ink:#0d1b2a;--bg:#f5f8fb;--card:#fff;--teal:#0b7d73;--muted:#5a6b7b;--line:#e3eaf1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;color:var(--ink);
+background:var(--bg);line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:24px 20px 60px}
+.back{display:inline-block;color:var(--teal);text-decoration:none;font-size:.9rem;margin-bottom:20px}
+h1{font-size:clamp(1.5rem,1.2rem+2vw,2rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.intro{font-size:1.08rem;color:#26323f;margin-bottom:8px}
+h2{font-size:1.15rem;margin:26px 0 6px;letter-spacing:-.01em}
+p{margin-bottom:6px;color:#2c3a47}
+.takeaway{background:#e3f4f1;border-left:3px solid var(--teal);border-radius:10px;
+padding:16px 18px;margin:28px 0;font-weight:600}
+.cta{display:block;text-align:center;background:linear-gradient(135deg,#0e9488,#0b7d73);
+color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:12px;margin:24px 0}
+.disc{background:#fff8ec;border:1px solid #f4e3c1;color:#7a5c1e;border-radius:10px;
+padding:12px 14px;font-size:.82rem;line-height:1.6;margin-top:24px}
+footer{color:#8a98a6;font-size:.78rem;margin-top:20px;text-align:center}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← Back to DeliverPulse</a>
+<h1>Beehiiv Mailchimp email delivery monitoring</h1>
+<p class="intro">You hit send, watch the open rate tick up, and then quietly wonder: are these emails actually landing in inboxes, or disappearing into spam folders nobody checks? That gap between 'sent' and 'delivered' is where most newsletter operators lose sleep — and Beehiiv and Mailchimp handle visibility into that gap differently enough that it is worth understanding before you commit to either platform.</p>
+<h2>Delivered ≠ Inbox</h2><p>Both platforms report a 'delivered' count, but that only means the receiving mail server accepted the message — not that it cleared spam filters or reached the primary tab. A healthy open rate is one proxy for good inbox placement, but a sudden drop in opens could mean spam filtering, a fatigued list, or just a weak subject line. Never use open rate as your only deliverability signal.</p><h2>What Beehiiv Shows You</h2><p>Beehiiv gives you per-broadcast open rates, click rates, and an unsubscribe count in a clean dashboard. For serious deliverability diagnostics — things like inbox placement breakdowns by provider or spam complaint rates — you will need to connect an external tool or check your sending domain health separately. Beehiiv's built-in monitoring is readable and fast, but it is more 'newsletter analytics' than 'email ops toolkit'.</p><h2>What Mailchimp Shows You</h2><p>Mailchimp surfaces more deliverability detail out of the box: bounce categories (hard vs soft), abuse complaint rates, and some account-level reputation signals. Their compliance team is also quicker to flag or pause accounts that trip thresholds — which can feel harsh, but actually tells you something is wrong before Google or Microsoft quietly starts junking your mail. Check your audience health dashboard regularly, not just after each send.</p><h2>Third-Party Tools Worth Adding</h2><p>Neither platform fully replaces a dedicated inbox placement test. Tools like Mail Tester, GlockApps, or MXToolbox (check current pricing and features on their own sites) let you send a test message and see how major providers score it before you blast your real list. Running one of these after any major template change or domain configuration update is a good habit — it surfaces authentication issues (SPF, DKIM, DMARC misconfig) that platform dashboards won't catch.</p><h2>The Metrics That Actually Matter</h2><p>Focus on: bounce rate (hard bounces especially — clean these out fast), spam complaint rate (keep it as low as you possibly can; exact acceptable thresholds vary by provider and change over time, so check official sender guidelines), and list engagement trend over rolling 30-day and 90-day windows. A shrinking engaged segment is an early warning sign that deliverability is slipping even if your 'delivered' count looks fine.</p>
+<div class="takeaway">👉 Before your next send, run your current template through a free inbox placement tester, verify your SPF and DKIM records are correctly set up for your sending domain, and make a habit of checking bounce and complaint numbers after every broadcast — not just open rate.</div>
+<a class="cta" href="../index.html#join">Get the full checklist + early access →</a>
+<div class="disc">⚠️ General reference based on public information — not professional advice. Always verify specifics with official sources or a qualified professional.</div>
+<footer>© DeliverPulse</footer>
+</div></body></html>
